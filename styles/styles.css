@@ -1,0 +1,85 @@
+@font-face {
+  font-family: "PT Sans";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/ptsans-400.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "PT Sans";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("../fonts/ptsans-700.woff2") format("woff2");
+}
+
+body {
+  color: #333333;
+  font-family: "PT Sans", sans-serif;
+  font-size: 18px;
+  line-height: 26px;
+  background-color: #f2f2f2;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+.site-menu {
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.image-container {
+  background-image: url(../images/background/promo.jpg), url(../images/background/promo-collar.svg);
+  background-color: #1a1c42;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-size: 100% auto, cover;
+}
+
+.advantages {
+  text-align: center;
+}
+
+.advantages-content {
+  padding: 69px 69px 275px;
+}
+
+.section-title {
+    margin: 0;
+    margin-bottom: 25px;
+    color: #000000;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 36px;
+    text-transform: uppercase;
+}
+
+.section-description {
+    margin: 0;
+    font-size: 22px;
+    line-height: 26px;
+}
+
+.advantages-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+
+
+.button {
+  color: #ffffff;
+  background-color: #756157;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  text-decoration: none;
+}
